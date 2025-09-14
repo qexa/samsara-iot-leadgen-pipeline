@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "samsara-iot-leadgen-pipeline"
+version = "0.1.0"
+description = "Lead discovery and CRM loading toolkit for Samsara AE motion"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "python-dotenv",
+    "requests",
+    "PyYAML",
+    "simple-salesforce",
+    "hubspot-api-client",
+    "backoff"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["leadgen", "leadgen.sources", "leadgen.exporters"]

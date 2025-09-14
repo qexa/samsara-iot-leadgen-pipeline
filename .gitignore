@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+.envrc
+*.sqlite3
+*.db
+build/
+dist/
+.eggs/
+*.egg-info/
+.cache/
+.pytest_cache/
+# OS
+.DS_Store
+Thumbs.db
+# Project
+/.coverage
+/.mypy_cache
+/leads*.csv
+/output/
